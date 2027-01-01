@@ -1,0 +1,4 @@
+{
+  "raw_weight": 0.5,
+  "objective": "mean of MAP@10, NDCG@10 and P@10 over all validation seeds"
+}
