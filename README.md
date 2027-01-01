@@ -1,6 +1,6 @@
 # Hierarchical Cross-Modal Attention with Dynamic Weighting for Multimodal Music Information Retrieval
 
-Code, verification records, and submission artifacts. See [README.txt](README.txt) and `Response_to_Editor.docx` for full documentation and offline verification instructions.
+Code, verification records, and submission artifacts. See [README.txt](README.txt) for full documentation and offline verification instructions.
 
 ## Large Files (>100 MB) in GitHub Release `v1.0`
 

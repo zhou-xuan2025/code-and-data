@@ -6,6 +6,9 @@ Records/round3/cache/content.pt
 Records/round4/package/blocks.pt
 Records/round3/package/onion/pair_inputs.pt
 
+# Excluded editorial response document (kept locally only)
+Response_to_Editor.docx
+
 # OS & temporary files
 __pycache__/
 *.pyc
