@@ -1,0 +1,26 @@
+{
+  "dataset": "Music4All-Onion",
+  "seed": 789,
+  "unit": "track",
+  "operation": "evaluate_rankings",
+  "ranking": "cosine",
+  "embedding_dim": 768,
+  "precision": "float64",
+  "source_manifest": "../../manifests/dataset.json",
+  "split": "test",
+  "queries": 10691,
+  "candidates_per_query": 10690,
+  "exclude_query": true,
+  "top_k": [
+    5,
+    10,
+    20
+  ],
+  "primary_k": 10,
+  "relevance": {
+    "type": "Jaccard",
+    "threshold": 0.4,
+    "tags_per_track": 5
+  },
+  "batch_size": 128
+}

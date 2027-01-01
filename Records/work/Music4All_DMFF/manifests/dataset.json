@@ -1,0 +1,34 @@
+{
+  "dataset": "Music4All-Onion",
+  "unit": "track",
+  "counts": {
+    "retained": 106914,
+    "missing_lyrics": 797,
+    "missing_audio": 790,
+    "missing_cover": 768
+  },
+  "candidates": 109269,
+  "retained": 106914,
+  "split_counts": {
+    "train": {
+      "artists": 34014,
+      "tracks": 85532
+    },
+    "val": {
+      "artists": 4252,
+      "tracks": 10691
+    },
+    "test": {
+      "artists": 4252,
+      "tracks": 10691
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1011
+  ],
+  "scope": "retrieval_evaluation"
+}

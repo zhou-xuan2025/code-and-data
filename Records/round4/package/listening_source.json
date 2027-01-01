@@ -1,0 +1,22 @@
+{
+  "urls": [
+    "http://labrosa.ee.columbia.edu/~dpwe/tmp/train_triplets.txt.zip",
+    "http://millionsongdataset.com/sites/default/files/challenge/train_triplets.txt.zip"
+  ],
+  "sha256": "307d95b69a8c7aa6dca3e2c078dd0493828991e1861caa3ee7680cb4ee6210e9",
+  "mismatch_url": "http://millionsongdataset.com/sites/default/files/tasteprofile/sid_mismatches.txt",
+  "mismatch_sha256": "5aae73d9ef1611ad9e875d72bacd41801b1f07865f2954ecfec45acc8ecdf70d",
+  "excluded_songs": 18913,
+  "cohort_excluded": 0,
+  "rows": 48373586,
+  "val": {
+    "n": 2292,
+    "with_users": 2292,
+    "pairs": 398004
+  },
+  "test": {
+    "n": 2112,
+    "with_users": 2112,
+    "pairs": 413746
+  }
+}

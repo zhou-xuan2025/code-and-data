@@ -1,0 +1,18 @@
+{
+  "test": {
+    "url": "http://millionsongdataset.com/sites/default/files/lastfm/lastfm_test.zip",
+    "sha256": "3bc68950f7ccdb38206335fab2f93d257be4d630fbe0a2eec149f74ba8aa2fe2"
+  },
+  "train": {
+    "url": "http://millionsongdataset.com/sites/default/files/lastfm/lastfm_train.zip",
+    "sha256": "e8c798fdc300703fb1638bef73bc7f06d37e720c9a087a9856bd5e5bd4ae9b26"
+  },
+  "val_features": {
+    "positive": 2072,
+    "direct_pairs": 2844
+  },
+  "test_features": {
+    "positive": 1834,
+    "direct_pairs": 2407
+  }
+}

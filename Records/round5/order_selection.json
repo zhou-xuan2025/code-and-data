@@ -1,0 +1,18 @@
+{
+  "parent_objective": 0.36877259271355045,
+  "linear": {
+    "second": 0.08,
+    "fourth": 0.92
+  },
+  "selected": {
+    "second": 0.031691088000000006,
+    "fourth": 0.4561462620000001,
+    "item5": 0.26409240000000006,
+    "cross_query40": 0.16505775,
+    "cross40": 0.0482625,
+    "cross_query5": 0.02475,
+    "relative15": 0.01
+  },
+  "objective": 0.3710267322463573,
+  "validation_gain": 0.0022541395328068425
+}

@@ -1,0 +1,10 @@
+{
+  "urls": [
+    "http://labrosa.ee.columbia.edu/~dpwe/tmp/lastfm_tags.db",
+    "http://millionsongdataset.com/sites/default/files/lastfm/lastfm_tags.db"
+  ],
+  "bytes": 594083840,
+  "sha256": "2bf7d84d44612ab775afbc97d85e752fb2c9dfa75d357cc4fcd50b5d6c9fe6e5",
+  "source": "http://millionsongdataset.com/lastfm/",
+  "integrity": "ok"
+}
