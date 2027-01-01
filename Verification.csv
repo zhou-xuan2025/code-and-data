@@ -1,0 +1,10 @@
+record_under_Records,count,unit,status
+verification/replay.csv,10,ranking checks,pass
+refinement/replay.csv,40,ranking checks,pass
+round3/package/replay.csv,60,ranking checks,pass
+verification/legacy_audit/seeds.csv,5,legacy ranking arithmetic,pass
+round4/package/seeds.csv,40,recall rankings,pass
+round4/package/replacement/checks.json,40537,public track IDs and ordered labels,pass
+round5/seeds.csv,50,full-gallery method and protocol combinations across five seeds,pass
+round5/order_seeds.csv,30,top-ten method and protocol combinations across five seeds,pass
+round5/check_table.py,14,summary rows recalculated from hits and denominators,pass

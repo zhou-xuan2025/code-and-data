@@ -1,0 +1,14 @@
+# Large files (>100 MB) hosted in GitHub Release v1.0
+# Run `python download_large_files.py` to restore them to their exact paths.
+Records/work/ref_onion.pt
+Records/work/ref_msdi.pt
+Records/round3/cache/content.pt
+Records/round4/package/blocks.pt
+Records/round3/package/onion/pair_inputs.pt
+
+# OS & temporary files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*

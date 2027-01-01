@@ -1,0 +1,15 @@
+{
+  "new_tracks": 40537,
+  "new_artists": 3964,
+  "new_albums": 12241,
+  "splits": {
+    "train": 32278,
+    "test": 4245,
+    "val": 4014
+  },
+  "unresolved_historical_tracks": 106914,
+  "historical_aliases_used": 0,
+  "new_tags_verified": 40537,
+  "dictionary_sha256": "8a62f5373ae386ea9de3c8c34391559be49a8f925579a509992485f66af84bdb",
+  "cohort_sha256": "b111fec265b9f3a7c1ce01865dca9e03e90f741b6c42a617056bf7ee7dee7fdb"
+}

@@ -1,0 +1,22 @@
+{
+  "weighted_tag_rows": 109269,
+  "unique_track_ids": 108286,
+  "duplicate_rows": 983,
+  "top_tag_counts_capped_at_5": {
+    "1": 3743,
+    "5": 75928,
+    "0": 20194,
+    "2": 2809,
+    "3": 2821,
+    "4": 2791
+  },
+  "artist_linked_ids": 72159,
+  "album_linked_ids": 71076,
+  "unique_artist_and_album_with_5_tags": 49408,
+  "archive_rows": 106914,
+  "literal_track_matches": 0,
+  "literal_artist_mbid_matches": 0,
+  "archive_vocabulary": 129,
+  "archive_ordered_tag_matches": 0,
+  "archive_set_tag_matches": 0
+}
