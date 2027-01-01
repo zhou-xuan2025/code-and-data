@@ -1,0 +1,18 @@
+{
+  "file": "userid_trackid_count.tsv.bz2",
+  "zenodo_md5": "md5:314b51196a9c8f333c7fefc0711760a1",
+  "sha256": "90cbc25042b8cc8ea18d96393ece46791206b96476a72545d8f33423568b4e64",
+  "url": "https://zenodo.org/api/records/6609677/files/userid_trackid_count.tsv.bz2/content",
+  "rows": 50016042,
+  "matched": 5929704,
+  "val": {
+    "tracks": 4014,
+    "positive_profile": 2067,
+    "pairs": 2756091
+  },
+  "test": {
+    "tracks": 4245,
+    "positive_profile": 2367,
+    "pairs": 3173613
+  }
+}

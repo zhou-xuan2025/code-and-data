@@ -1,0 +1,6 @@
+seed,path,sha256,epoch
+42,refinement/onion/seed_42/best.pt,70bc268bab801b2231f730e2bd50f912dd9c0e5701359e6d1a1429ae0e95a656,5
+123,refinement/onion/seed_123/best.pt,ad36e801d178b1dc3e7c239a526345e03a94919f3dc4ea3752146ea19294c28e,5
+456,refinement/onion/seed_456/best.pt,2fa404923ba8192f45a1c6ab8db38643342b08001c7b76b0b83475355c70fe74,5
+789,refinement/onion/seed_789/best.pt,aa25b2b3d1f6ef8522d6a734959b92ad0755b0577dbc8850b53836c3da72bfc6,5
+1011,refinement/onion/seed_1011/best.pt,7a38ff7ff27c9f6d470bfdfd54a28416a8a857a7fc1e2fa9a8068f9ec60fe38d,5

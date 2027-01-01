@@ -1,0 +1,38 @@
+{
+  "archive_sha256": "519206d0a5c1768e3801a0fef3eabdc032c4a0a01f0029777434f45a1a11aea3",
+  "alignment_sha256": "f352c4c791d2bccac186b567aafc4beccba4727ac0d219f1326201d8e049611b",
+  "public_join_sha256": "271488f1d4bd5c0d48f5daa76b426a93259212130c53f723d101d1a3e3431a14",
+  "retained_rows_identical_on_common_fields": 106914,
+  "verified_new_joins": 40537,
+  "legacy_candidate_literal_matches": 0,
+  "former_artist_ids_overlapping_public_mbids": 0,
+  "former_album_ids_overlapping_public_mbids": 0,
+  "archive": {
+    "rows": 106914,
+    "ordered_lists": 816,
+    "unordered_sets": 816,
+    "vocabulary": 129,
+    "vocabulary_by_position": [
+      25,
+      26,
+      26,
+      23,
+      34
+    ],
+    "words_in_multiple_positions": 4
+  },
+  "new_public": {
+    "rows": 40537,
+    "ordered_lists": 36829,
+    "unordered_sets": 30003,
+    "vocabulary": 11938,
+    "vocabulary_by_position": [
+      1773,
+      3098,
+      4211,
+      5279,
+      6404
+    ],
+    "words_in_multiple_positions": 4112
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://zenodo.org/api/records/6609677/files/id_tags_tf-idf.tsv.bz2/content",
+  "sha256": "5e7485f28aa597a8084125fbda9b4dcc1352bb52f7a513e8bf5c46633ac05937",
+  "old_sha256": "519206d0a5c1768e3801a0fef3eabdc032c4a0a01f0029777434f45a1a11aea3",
+  "archive_rows": 106914,
+  "distinct_sets": 816,
+  "columns": 178108,
+  "rows": 88092,
+  "unique_ids": 88092,
+  "negative_entries": 335547,
+  "positive_entries": 3225048,
+  "eligible_rows": 75928,
+  "matched_archive_rows": 0,
+  "matched_public_rows": 0,
+  "matched_sets": 0
+}
