@@ -1,0 +1,46 @@
+{
+  "source": "verification/new_onion/tracks.csv",
+  "sha256": "b111fec265b9f3a7c1ce01865dca9e03e90f741b6c42a617056bf7ee7dee7fdb",
+  "unique_ids": 40537,
+  "artist_overlap": 0,
+  "splits": {
+    "track_id": {
+      "test": 4245,
+      "train": 32278,
+      "val": 4014
+    },
+    "artist_id": {
+      "test": 397,
+      "train": 3171,
+      "val": 396
+    }
+  },
+  "albums_in_multiple_splits": 0,
+  "missing_or_zero": {
+    "audio": 0,
+    "text": 4302,
+    "video": 5057
+  },
+  "exact_duplicates": {
+    "ivec256": {
+      "rows_in_duplicate_groups": 0,
+      "train_matching_heldout": 0,
+      "test_matching_val": 0
+    },
+    "lyrics_tf-idf": {
+      "rows_in_duplicate_groups": 799,
+      "train_matching_heldout": 20,
+      "test_matching_val": 2
+    },
+    "resnet": {
+      "rows_in_duplicate_groups": 494,
+      "train_matching_heldout": 5,
+      "test_matching_val": 0
+    },
+    "combined": {
+      "rows_in_duplicate_groups": 0,
+      "train_matching_heldout": 0,
+      "test_matching_val": 0
+    }
+  }
+}

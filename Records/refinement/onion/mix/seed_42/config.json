@@ -1,0 +1,41 @@
+{
+  "weights": [
+    0.5,
+    0.0,
+    0.5
+  ],
+  "selected": {
+    "learned_fraction": 0.25,
+    "val_MAP10": 0.1567130066262789
+  },
+  "grid": [
+    {
+      "learned_fraction": 0,
+      "val_MAP10": 0.13551004190360194
+    },
+    {
+      "learned_fraction": 0.1,
+      "val_MAP10": 0.14985741734365599
+    },
+    {
+      "learned_fraction": 0.25,
+      "val_MAP10": 0.1567130066262789
+    },
+    {
+      "learned_fraction": 0.5,
+      "val_MAP10": 0.14971429389772478
+    },
+    {
+      "learned_fraction": 0.75,
+      "val_MAP10": 0.12785225743031162
+    },
+    {
+      "learned_fraction": 0.9,
+      "val_MAP10": 0.10931748729220969
+    },
+    {
+      "learned_fraction": 1.0,
+      "val_MAP10": 0.09287695011432019
+    }
+  ]
+}

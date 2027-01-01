@@ -1,0 +1,23 @@
+{
+  "train": {
+    "items": 21384,
+    "mismatch_label": 0,
+    "audio_order_diff": 0,
+    "repeated_urls": 4465,
+    "same_url_multiple_vectors": 0
+  },
+  "val": {
+    "items": 4680,
+    "mismatch_label": 0,
+    "audio_order_diff": 0,
+    "repeated_urls": 972,
+    "same_url_multiple_vectors": 0
+  },
+  "test": {
+    "items": 4649,
+    "mismatch_label": 0,
+    "audio_order_diff": "no separate index",
+    "repeated_urls": 952,
+    "same_url_multiple_vectors": 0
+  }
+}

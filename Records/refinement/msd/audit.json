@@ -1,0 +1,26 @@
+{
+  "source": "verification/new_msd/alignment.csv",
+  "sha256": "a54fdb21d71d2d24f7921062d3956b3d57bce44e166ba96eaf47d422abebc6f4",
+  "unique_ids": 112728,
+  "artist_overlap": 0,
+  "splits": {
+    "track_id": {
+      "test": 11293,
+      "train": 90331,
+      "val": 11104
+    },
+    "artist_id_via_name": {
+      "test": 1170,
+      "train": 9356,
+      "val": 1170
+    }
+  },
+  "songs_in_multiple_splits": 0,
+  "exact_duplicates": {
+    "bow": {
+      "rows_in_duplicate_groups": 2186,
+      "train_matching_heldout": 228,
+      "test_matching_val": 9
+    }
+  }
+}
