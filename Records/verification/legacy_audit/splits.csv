@@ -1,0 +1,4 @@
+split,tracks,artists
+test,10691,4252
+train,85532,34014
+val,10691,4252

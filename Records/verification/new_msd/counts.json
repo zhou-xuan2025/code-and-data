@@ -1,0 +1,22 @@
+{
+  "mxm": 237662,
+  "CD2_overlap": 122448,
+  "status": {
+    "no_CD2": 115214,
+    "retained_partial": 112728,
+    "artist_unmatched": 6161,
+    "artist_ambiguous": 3559
+  },
+  "split": {
+    "artist_id_via_name": {
+      "test": 1170,
+      "train": 9356,
+      "val": 1170
+    },
+    "track_id": {
+      "test": 11293,
+      "train": 90331,
+      "val": 11104
+    }
+  }
+}

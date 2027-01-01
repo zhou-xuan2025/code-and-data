@@ -1,0 +1,17 @@
+{
+  "tfidf_columns": 178108,
+  "rows_with_absent_token": 18208,
+  "absent_tokens": [
+    "acoustic-set",
+    "classic-soul",
+    "early-2000s",
+    "hip-hop",
+    "lo-fi",
+    "modern-soul",
+    "neo-soul",
+    "rare-groove",
+    "road-trip",
+    "slow-jam",
+    "soft-soul"
+  ]
+}
